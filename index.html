@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript und DOM - Nachbereitungsauftrag</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+        rel="stylesheet">
+
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            gap: 50px;
+            font-family: "Lato", sans-serif;
+            padding: 15px;
+            color: #171718;
+            background-color: #e8e8f7;
+        }
+
+        .result {
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .result p {
+            font-size: 1.2rem;
+            letter-spacing: 0.2%;
+        }
+
+        form {
+            max-width: 50vh;
+            display: flex;
+            flex-direction: row;
+            gap: 15px;
+            align-items: center;
+        }
+
+        label {
+            font-weight: 600;
+            font-size: 1.2rem;
+        }
+
+        input {
+            width: 100%;
+            border: none;
+            padding: 10px 15px;
+        }
+
+        button {
+            font-weight: 500;
+            border: 3px solid transparent;
+            border-radius: 5px;
+            background-color: #171718;
+            color: #e8e8f7;
+            font-size: 1.2rem;
+            padding: 3px 5px;
+            transition: border 200ms ease-in;
+            cursor: pointer;
+        }
+
+        button:hover {
+            border: 3px solid rgb(7, 7, 88);
+        }
+    </style>
+</head>
+
+<body>
+
+    <section id="reverseString">
+        <h1>Reverse string</h1>
+        <form action="">
+            <label for="string">Text:</label>
+            <input type="text" name="string" id="reverseInput" required>
+            <button type="submit" id="reverseSubmit">Submit</button>
+        </form>
+        <div class="result">
+            <h2>Result:</h2>
+            <p id="reverseResult"></p>
+        </div>
+    </section>
+
+    <section id="leapYear">
+        <h1>Check leap year</h1>
+        <form action="">
+            <label for="year">Year:</label>
+            <input type="number" name="year" id="yearInput" required>
+            <button type="submit" id="yearSubmit">Submit</button>
+        </form>
+        <div class="result">
+            <h2>Result:</h2>
+            <p id="yearResult"></p>
+        </div>
+    </section>
+    <section id="pangramm">
+        <h1>Is this sentence a pangramm?</h1>
+        <form action="">
+            <label for="sentence">Sentence:</label>
+            <input type="text" name="sentence" id="sentenceInput" required>
+            <button type="submit" id="sentenceSubmit">Submit</button>
+        </form>
+        <div class="result">
+            <h2>Result:</h2>
+            <p id="sentenceResult"></p>
+        </div>
+    </section>
+    <script src="/script.js"></script>
+</body>
+
+</html>
